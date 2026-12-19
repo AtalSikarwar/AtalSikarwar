@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Atal 👋
 
-<!--
-**AtalSikarwar/AtalSikarwar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Full Stack Developer focused on building applications using Java, Spring Boot and MySQL.
 
-Here are some ideas to get you started:
+Building practical web applications with an emphasis on backend development and full-stack technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Technical Skills
+
+- **Languages:** Java, JavaScript, SQL
+- **Backend:** Core Java, Spring Boot, JDBC
+- **Frontend:** HTML, CSS, JavaScript, React.js
+- **Database:** MySQL
+- **Tools:** Eclipse, IntelliJ IDEA, VS Code, MySQL Workbench, Postman, Git, GitHub
+
+## 💻 Development Focus
+
+- Java application development
+- Backend development with Spring Boot
+- Full-stack web application development
+
+## 🚀 Projects
+
+Projects will be added here as they are completed and documented.
+
+## 📫 Connect with Me
+
+- **GitHub:** [AtalSikarwar](https://github.com/AtalSikarwar)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/atalsikarwar/)
